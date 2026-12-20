@@ -1,10 +1,10 @@
 # Aurora Ridge Run
 
-![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261220-1200/Ya-KARAS/makefun-aurora-ridge-run/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261220-1200/Ya-KARAS/makefun-aurora-ridge-run/reward.svg)
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/Ya-KARAS/makefun-aurora-ridge-run/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/Ya-KARAS/makefun-aurora-ridge-run/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
 
-Bounty: https://make.fun/bounty/best-flight-game-20261220-1200
+Bounty: [Make the best flight game on make.fun](https://make.fun/bounty/best-flight-game-20261220-1200)
 
 > "Eight rings over a dawn valley, one tank of fuel, and a short strip waiting at the far end."
 
